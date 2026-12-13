@@ -1,0 +1,19 @@
+export const experience = [
+  { company: "Karle Group of Companies", role: "Team Leader", period: "May 2026 – Present", points: ["Lead and manage a team of 6 members, assigning tasks and monitoring daily activities.", "Developed and delivered 3 full-stack websites for business requirements.", "Manage frontend, backend and website improvements.", "Plan and coordinate product photoshoots for marketing and promotional purposes.", "Design social media posts, promotional creatives, banners and digital advertisements using Canva and Adobe tools.", "Create packaging designs, product labels and branding materials.", "Plan monthly social media content calendars and marketing strategies.", "Conduct competitor website research and analysis.", "Explore AI tools and workflow automation to improve productivity."] },
+  { company: "QuickStep", role: "Software Trainee | Web Developer", period: "June 2024 – April 2026", points: ["Trained students in Full Stack Web Development, Digital Marketing and Data Analytics.", "Conducted practical training sessions and guided students through technical concepts.", "Developed and maintained responsive websites.", "Assisted in software development, testing and troubleshooting.", "Managed social media marketing campaigns and digital promotions.", "Created promotional graphics using Canva and Adobe tools.", "Managed website content updates and SEO activities."] },
+  { company: "Tuneup", role: "Digital Marketing Executive & Web Developer", period: "September 2021 – January 2024", points: ["Promoted educational courses and training programs.", "Managed social media platforms and digital campaigns.", "Created promotional posters, banners and marketing creatives.", "Supported lead generation, website content updates and online brand awareness."] },
+  { company: "Medpick", role: "Digital Marketing Executive", period: "June 2019 – August 2021", points: ["Planned and executed digital marketing campaigns.", "Managed social media platforms and online brand presence.", "Created promotional graphics and marketing content.", "Handled SEO activities and website content optimization."] }
+];
+export const skillGroups = [
+  { title: "Web Development", icon: "code", skills: ["HTML", "CSS", "JavaScript", "React", "Next.js", "Node.js", "Express.js", "MongoDB"] },
+  { title: "Digital Marketing", icon: "megaphone", skills: ["SEO", "Social Media Marketing", "Content Strategy", "Lead Generation", "Brand Promotion"] },
+  { title: "Creative Design", icon: "palette", skills: ["Canva", "Adobe Photoshop", "Adobe Illustrator", "Social Media Creatives", "Packaging Design", "Product Photography", "Video Editing"] },
+  { title: "AI & Automation", icon: "bot", skills: ["AI Tools", "AI Video Editing", "Workflow Automation", "AI-assisted Content Creation"] },
+  { title: "Leadership", icon: "users", skills: ["Team Management", "Project Coordination", "Planning", "Problem Solving", "Communication"] }
+];
+export const projects = [
+  { title: "Full Stack Project 01", category: "Web Development", description: "Add the project name, purpose, features and your contribution here.", stack: ["Next.js", "React", "Node.js"], image: "/projects/project-01.jpg", live: "", github: "" },
+  { title: "Full Stack Project 02", category: "Web Development", description: "Add the project name, purpose, features and your contribution here.", stack: ["React", "Express", "MongoDB"], image: "/projects/project-02.jpg", live: "", github: "" },
+  { title: "Full Stack Project 03", category: "Web Development", description: "Add the project name, purpose, features and your contribution here.", stack: ["Next.js", "TypeScript", "Database"], image: "/projects/project-03.jpg", live: "", github: "" }
+];
+export const creativeCategories = ["All", "Canva Designs", "Social Media Posts", "Photoshop Designs", "Illustrator Designs", "Packaging Designs", "Product Photography", "Video Editing", "Branding Projects"];
