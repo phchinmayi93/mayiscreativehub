@@ -13,3 +13,78 @@
 @media(max-width:900px){.studio-stage{height:720px;min-height:640px}.quick-nav{width:195px}.chat-panel{width:275px}}
 @media(max-width:650px){.studio-app{padding:0 12px 12px}.studio-topbar{height:66px}.top-status{display:none}.studio-title{padding:25px 0 18px}.studio-title h1{font-size:36px;letter-spacing:-2px}.studio-title p{font-size:11px;max-width:290px;margin:auto;line-height:1.6}.studio-stage{height:760px;min-height:760px}.quick-nav{top:auto;bottom:12px;right:10px;width:154px;padding:8px;gap:3px}.quick-nav>span{font-size:7px}.quick-nav button{padding:6px 4px;gap:1px 6px}.quick-nav button span{font-size:8px}.quick-nav button small{font-size:7px}.chat-panel{left:10px;bottom:12px;width:calc(100% - 176px);max-height:330px}.chat-messages{max-height:120px}.suggested-questions{max-height:67px;overflow:auto}.interaction-hint{left:10px;bottom:4px;font-size:6px}.avatar-caption{top:57%;font-size:8px}.scene-controls{top:10px;left:10px}.scene-controls button{padding:7px}.detail-panel{width:100%;padding:36px 18px}.panel-cards,.topic-grid{grid-template-columns:1fr}.studio-footer{font-size:7px;gap:8px}.studio-footer span:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+.studio-stage {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 120px); /* or whatever fits your header + footer */
+  overflow: hidden;
+}
+
+.quick-nav {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 210px;
+  max-height: calc(100% - 32px);
+  overflow-y: auto;
+  z-index: 6;
+  box-sizing: border-box;
+}
+
+/* Blog editor styling */
+
+.tiptap {
+  min-height: 350px;
+  outline: none;
+}
+
+.tiptap p {
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+.tiptap h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 24px 0 16px;
+}
+
+.tiptap h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 20px 0 12px;
+}
+
+.tiptap ul {
+  list-style-type: disc;
+  padding-left: 25px;
+}
+
+.tiptap ol {
+  list-style-type: decimal;
+  padding-left: 25px;
+}
+
+.tiptap blockquote {
+  border-left: 4px solid #1746D1;
+  padding-left: 16px;
+  margin: 20px 0;
+  color: #64748b;
+}
+
+.tiptap img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  color: #9ca3af;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
